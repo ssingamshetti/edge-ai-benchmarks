@@ -3,3 +3,4 @@
 *.onnx.data
 imagenette2-160/
 *.tgz
+*.engine
