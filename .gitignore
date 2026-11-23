@@ -1,3 +1,5 @@
 .venv/
 *.onnx
 *.onnx.data
+imagenette2-160/
+*.tgz
